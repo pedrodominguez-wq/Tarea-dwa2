@@ -1,0 +1,64 @@
+h1 {
+    text-align: center;
+}
+#caja_opciones {
+    background-color: gray;
+    margin: 10px auto;
+    text-align: center;
+}
+#contenedor {
+    background-color: rgb(236, 235, 235);
+    border: black solid;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 500px;
+    display: grid;
+}
+#caja_grande_platillos{
+
+    background-color: rgb(236, 235, 235);
+    border: black solid;
+    border-radius: 20px;
+    margin: 20px auto;
+    width: 500px;
+}
+
+#caja_platillo1 {
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    margin: 10px;
+    width: 450px;
+    border: blue solid;
+
+}
+
+#caja_platillo2{
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    margin: 10px;
+    width: 450px;
+    border: red solid;
+}
+
+#caja_top{
+  background-color: white;
+    border-radius: 20px;
+    display: grid;
+    margin: 10px auto;
+    width: 450px;
+    border: green solid;
+}
+
+#contenedor_img{
+    border: black solid;
+    margin: 10px;
+    width: 100px;
+    height: 100px;
+}
+#contenedor_txt{
+    flex: 1;
+    text-align: center;
+}
